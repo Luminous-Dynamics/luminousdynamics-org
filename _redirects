@@ -1,0 +1,6 @@
+/index.html / 301
+/projects.html /projects/ 301
+/research.html /research/ 301
+/funding.html /funding/ 301
+/about.html /about/ 301
+https://www.luminousdynamics.io/* https://luminousdynamics.io/:splat 301
